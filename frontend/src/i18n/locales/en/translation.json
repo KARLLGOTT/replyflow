@@ -171,7 +171,7 @@
   "telegram": {
     "title": "Telegram Bot",
     "how_to_use": "How to use the bot",
-    "step1": "Find the bot: @replayflow_ai_bot",
+    "step1": "Find the bot: @replyflow_ai_bot",
     "step2": "Send command: /start",
     "step3": "Link your account: /setkey YOUR_API_KEY",
     "step4": "Send customer questions to the bot",
