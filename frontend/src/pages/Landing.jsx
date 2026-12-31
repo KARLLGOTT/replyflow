@@ -260,7 +260,7 @@ export default function Landing() {
         </p>
 		<div className="flex gap-4 justify-center mt-6">
           <a 
-            href="https://t.me/replayflow_ai_bot" 
+            href="https://t.me/replyflow_ai_bot" 
             target="_blank"
             className="bg-[#26A5E4] hover:bg-[#1e8ec4] text-white px-6 py-3 rounded-xl font-bold transition"
           >
