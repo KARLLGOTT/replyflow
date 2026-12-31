@@ -83,7 +83,7 @@ webbrowser.open(FRONTEND_URL)
 
 # --- Ожидание и завершение ---
 try:
-    print("SmartReplay запущен. Ctrl+C для остановки.")
+    print("SmartReply запущен. Ctrl+C для остановки.")
     while True:
         time.sleep(1)
 except KeyboardInterrupt:
